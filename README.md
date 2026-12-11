@@ -13,7 +13,7 @@
 <sup>normally spotted on safe server #1 at mcyt or docks</sup>
   <br> <sub>1. oomfs and people i wanna oomf up in following </sub>
   <br>
-  <a href="https://github.com/charming-xiaomao"><sub>cas  matching duo</sub></a>  ⠀ <a href="https://github.com/IyricaI"><sub>alic  sibling duo</sub></a>
+  <a href="https://github.com/6astiel"><sub>cas  matching duo</sub></a>  ⠀ <a href="https://github.com/IyricaI"><sub>alic  sibling duo</sub></a>
   <br> <br>
    <sub>2.  my accounts wahh </sub>
   
