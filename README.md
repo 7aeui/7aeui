@@ -8,18 +8,10 @@
 
    
 <div id="text" align="center">
-
-  [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31r3kkdkiskdefbnbzlba3bewt4a&cover_image=true&theme=novatorem&show_offline=true&background_color=1b1d30&interchange=false&profanity=false&hide_remaster=false&bar_color=faffe9&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile)
-
-<table width=“20” height=“200”><tr><td>
-
-<img src="https://file.garden/amjClnAAXW4qEKsH/blur_edges%20(2).png" width="321" alt="Description">
-</td></tr></table>
-<div align="left">
- <br><br>
  
+
 <div id="text" align="center">  <details> 
- <summary><sup>${\textsf{\color{#CA4596} before　\color{#B83F92} u　\color{#A6398D} interact　\color{#943389} with　\color{#812E85} 　\color{#6F2881} me　\color{#5D227C} read　\color{#4B1C78} first }}$ </sup></summary>
+ <summary><sub>ㅤclick 4 infoㅤ</sub></summary>
 <br>
 <sup>I AM 15 YEARS OLD ok, if i have no resp on, <br>it just means im busy on offtab mode most of the time <br>doing homework watching youtube or drawing </sup>
 <br><br>
@@ -27,14 +19,23 @@
 <br><br>
 <sup>i mostly block freely but basic dni,<br> younger than 13yo dni unless it is important</sup>
 
-   
  </details>
  </div> 
+<br>
+<table width=“20” height=“200”><tr><td>
+
+<img src="https://file.garden/amjClnAAXW4qEKsH/blur_edges%20(2).png" width="321" alt="Description">
+</td></tr></table>
+<div align="left">
+ <br>
+ 
 
  </details>
  </div>
 
- 
+<sup>[atabook](https://7aeui.atabook.org/)　[rentry](https://rentry.co/kian-_-)</sup>
+
+  [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31r3kkdkiskdefbnbzlba3bewt4a&cover_image=true&theme=novatorem&show_offline=true&background_color=1b1d30&interchange=false&profanity=false&hide_remaster=false&bar_color=faffe9&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile) 
 
   
 
