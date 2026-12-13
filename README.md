@@ -35,6 +35,6 @@
  </details>
  </div>
 
-<sup>[atabook](https://7aeui.atabook.org/)　[rentry](https://rentry.co/kian-_-)　[COLOR MY TREE NOWWWW](https://colormytree.me/2026/01KB95S27MP1VAF4EH20M1NJA0)</sup>
+<sup>[atabook](https://7aeui.atabook.org/)　[rentry1](https://rentry.co/7aeui)　[rentry2](https://rentry.co/kian-_-)　[COLOR MY TREE NOWWWW](https://colormytree.me/2026/01KB95S27MP1VAF4EH20M1NJA0)</sup>
 
   [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31r3kkdkiskdefbnbzlba3bewt4a&cover_image=true&theme=novatorem&show_offline=true&background_color=1b1d30&interchange=false&profanity=false&hide_remaster=false&bar_color=faffe9&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile) 
