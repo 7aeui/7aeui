@@ -17,7 +17,7 @@
 <br><br>
 <sup>talk to me i dont know who <br>or how to start conversations with people<br> i will mostly adapt my personality to people<br> be playfully rude with me i do the same</sup>
 <br><br>
-<sup>i mostly block freely but basic dni,<br> younger than 13yo dni unless it is important</sup>
+<sup>im normally at mcyt cause there isnt a spn area :(<br> WINC**TERS DNI PROTREE DNI (i hide every protree)</sup>
  
 <br><sup>[cas BFFF](https://github.com/6astiel)　[ALIC!! mai BRO](https://github.com/IyricaI)　+ in following</sup><br>
 <sup>i lvoe GETTING oomfs and friends ok oomf me UP</sup>
