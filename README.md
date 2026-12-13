@@ -2,7 +2,7 @@
 
 <img src="https://file.garden/amjClnAAXW4qEKsH/Untitled97_0017-23-11_20260827123341__fliter--x-rays__channel--all__mode--overlay.png" width="400" align="left">
 <br><br>
-<img src="https://komarev.com/ghpvc/?username=tigersprint&style=plastic&color=1B1D30&label=ㅤtwitchㅤviewsㅤ&base=10000" width="120" height="19" alt="Description">⠀  ⠀<sup>sign my atabook</sup>
+<img src="https://komarev.com/ghpvc/?username=tigersprint&style=plastic&color=1B1D30&label=ㅤsupernaturalㅤbeingsㅤ&base=10000" width="120" height="19" alt="Description"> ⠀  ⠀<sup>sign my atabook</sup>
 
 <br>
  <a href="https://rentry.co/kian-_-"><img src="https://file.garden/amjClnAAXW4qEKsH/Untitled97_0017-23-11_20260829145922.png" width="130"/><a href="https://7aeui.atabook.org/"><img src="https://file.garden/amjClnAAXW4qEKsH/Untitled97_0017-23-11_20260829145846.png" width="120"/>
