@@ -1,48 +1,42 @@
 <div id="text">
 
-<img src="https://file.garden/amjClnAAXW4qEKsH/Untitled97_0017-23-11_20260827123341__fliter--x-rays__channel--all__mode--overlay.png" width="400" align="left">
 <br><br>
-<img src="https://komarev.com/ghpvc/?username=tigersprint&style=plastic&color=1B1D30&label=ㅤsupernaturalㅤbeingsㅤ&base=10000" width="120" height="19" alt="Description"> ⠀  ⠀<sup>sign my atabook</sup>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=tigersprint&style=plastic&color=1B1D30&label=ㅤsupernaturalㅤbeingsㅤ&base=10000" width="120" height="19" alt="Description"> ⠀  ⠀<sup>sign my atabook</sup></p>
 
-<br>
- <a href="https://rentry.co/kian-_-"><img src="https://file.garden/amjClnAAXW4qEKsH/Untitled97_0017-23-11_20260829145922.png" width="130"/><a href="https://7aeui.atabook.org/"><img src="https://file.garden/amjClnAAXW4qEKsH/Untitled97_0017-23-11_20260829145846.png" width="120"/>
-<br> <details> <summary> <sup>${\textsf{\color{#CA4596} click　\color{#B83F92} 4　\color{#A6398D} more　\color{#943389} info　\color{#812E85} or　\color{#6F2881} view　\color{#5D227C} my　\color{#4B1C78} accounts }}$ </sup>
-</a> </summary> 
- 
-<sub>c+h and interact freely unless i have dni</sub><br>
-<sup>normally spotted on safe server #1 at mcyt or docks</sup>
-  <br> <sub>1. oomfs and people i wanna oomf up in following </sub>
-  <br>
-  <a href="https://github.com/6astiel"><sub>cas  matching duo</sub></a>  ⠀ <a href="https://github.com/IyricaI"><sub>alic  sibling duo</sub></a>
-  <br> <br>
-   <sub>2.  my accounts wahh </sub>
-  
-  <a href="https://github.com/jeongtaeui"><sup>second main account</sup>
-  <br>
-  <a href="https://github.com/iItae"><sup>following account</sup>
-  
- </details>
- 
-<img src="https://file.garden/amjClnAAXW4qEKsH/Untitled97_0017-23-11_20260829144053__fliter--x-rays__channel--red__mode--overlay.png" width="250" align="left"/>
+<p align="center"><sub>i mostly block freely but basic dni, </sub> </p>
+ <p align="center"><sup>younger than 13yo dni unless it is important</sup></p>
 
+   
+<div id="text" align="center">
+
+  [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31r3kkdkiskdefbnbzlba3bewt4a&cover_image=true&theme=novatorem&show_offline=true&background_color=1b1d30&interchange=false&profanity=false&hide_remaster=false&bar_color=faffe9&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile)
+
+<table width=“20” height=“200”><tr><td>
+
+<img src="https://file.garden/amjClnAAXW4qEKsH/blur_edges%20(2).png" width="321" alt="Description">
+</td></tr></table>
 <div align="left">
-<br><br><br><br><br><br><br><br><br><br><br><img src="https://file.garden/amjClnAAXW4qEKsH/Untitled98_20260829214416__fliter--x-rays__channel--red__mode--overlay.png" width=345" align="left">
-
  <br><br>
  
-  <details>
+<div id="text" align="center">  <details> 
  <summary><sup>${\textsf{\color{#CA4596} before　\color{#B83F92} u　\color{#A6398D} interact　\color{#943389} with　\color{#812E85} 　\color{#6F2881} me　\color{#5D227C} read　\color{#4B1C78} first }}$ </sup></summary>
 <br>
-<sup>I AM 15 YEARS OLD ok, if i have no resp on, it just means im busy on offtab mode most of the time doing homework watching youtube or drawing </sup>
+<sup>I AM 15 YEARS OLD ok, if i have no resp on, <br>it just means im busy on offtab mode most of the time <br>doing homework watching youtube or drawing </sup>
 <br><br>
-<sup>talk to me i dont know who or how to start conversations with people i will mostly adapt my personality to people be playfully rude with me i do the same</sup>
+<sup>talk to me i dont know who <br>or how to start conversations with people<br> i will mostly adapt my personality to people<br> be playfully rude with me i do the same</sup>
 <br><br>
-<sup>i mostly block freely but basic dni, younger than 13yo dni unless it is important</sup>
+<sup>i mostly block freely but basic dni,<br> younger than 13yo dni unless it is important</sup>
 
    
  </details>
+ </div> 
+
+ </details>
  </div>
 
-  [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31r3kkdkiskdefbnbzlba3bewt4a&cover_image=true&theme=novatorem&show_offline=true&background_color=1b1d30&interchange=false&profanity=false&hide_remaster=false&bar_color=faffe9&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile)
+ 
+
+  
+
 
   
