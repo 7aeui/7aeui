@@ -26,7 +26,7 @@
 <br>
 <table width=“20” height=“200”><tr><td>
 
-<img src="https://file.garden/amjClnAAXW4qEKsH/blur_edges%20(2).png" width="321" alt="Description">
+<img src="https://file.garden/amjClnAAXW4qEKsH/blur_edges%20(2).png" width="340" alt="Description">
 </td></tr></table>
 <div align="left">
  <br>
